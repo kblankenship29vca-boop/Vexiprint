@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>VexiPrint</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:white;
+  color:#111;
+}
+
+header {
+  text-align:center;
+  padding:30px;
+  border-bottom:1px solid #ddd;
+}
+
+.logo {
+  font-size:28px;
+  font-weight:bold;
+}
+
+.symbol {
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.container {
+  max-width:700px;
+  margin:auto;
+  padding:30px;
+}
+
+.card {
+  border:1px solid #ddd;
+  padding:25px;
+  border-radius:10px;
+  margin-bottom:25px;
+  background:#fafafa;
+}
+
+h2 {
+  margin-top:0;
+}
+
+input, select, textarea {
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  font-size:14px;
+}
+
+button {
+  margin-top:15px;
+  padding:14px;
+  width:100%;
+  background:black;
+  color:white;
+  border:none;
+  border-radius:6px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+button:hover {
+  opacity:0.9;
+}
+
+.color-placeholder {
+  border:2px dashed #bbb;
+  padding:20px;
+  text-align:center;
+  color:#777;
+  margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="symbol">⚙️</div> <!-- replace with your symbol -->
+<div class="logo">VexiPrint</div>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Create Account</h2>
+
+<!-- FORM SUBMISSION SERVICE -->
+<form action="https://formsubmit.co/kblankenship29vca@gmail.com" method="POST">
+
+<input type="hidden" name="_subject" value="New VexiPrint Signup!">
+<input type="hidden" name="_template" value="table">
+
+<label>Email</label>
+<input type="email" name="email" required>
+
+<label>Password</label>
+<input type="password" name="password" required>
+
+<label>Order Type</label>
+<select name="order_type">
+<option>Pre-made Design</option>
+<option>Custom Design</option>
+</select>
+
+<label>Custom Size</label>
+<select name="size">
+<option>Small ($1–5)</option>
+<option>Medium ($5–10)</option>
+<option>Large ($10–15+)</option>
+</select>
+
+<label>Custom Request Details</label>
+<textarea name="details" placeholder="Describe your custom idea..."></textarea>
+
+<button type="submit">Create Account & Submit</button>
+
+</form>
+</div>
+
+<div class="card">
+<h2>Colors (Coming Soon)</h2>
+<p>You can add colors and pictures later.</p>
+
+<div class="color-placeholder">
+Add color images here later
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
